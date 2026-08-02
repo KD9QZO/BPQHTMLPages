@@ -1,43 +1,45 @@
 <!-- Version 7 2/1/2017 -->
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html><head><title>Main Configuration</title>
+<html>
+	<head>
+		<title>Main Configuration</title>
 
-<script type="text/javascript"> 
- 
-var Main
-var fromleft;
+		<script type="text/javascript">
+		var Main
+		var fromleft;
 
-function initialize()
-{	
-	var w=window,d=document,e=d.documentElement,g=d.getElementsByTagName('body')[0];
-	x=w.innerWidth||e.clientWidth||g.clientWidth;
-	fromleft = (x / 2) - 350;
-	if (fromleft < 0) {fromleft = 0;}
-	Main = document.getElementById("main"); 
-	Main.style.left = fromleft + "px";
-}
-</script>
-</head><body style="background-image: url(/background.jpg);" onload="initialize()" onresize="initialize()">
-<h3 align="center">BPQ32 BBS %s</h3>
+		function initialize() {
+			var w=window,d=document,e=d.documentElement,g=d.getElementsByTagName('body')[0];
+			x=w.innerWidth||e.clientWidth||g.clientWidth;
+			fromleft = (x / 2) - 350;
+			if (fromleft < 0) {fromleft = 0;}
+			Main = document.getElementById("main"); 
+			Main.style.left = fromleft + "px";
+		}
+		</script>
+	</head>
 
-<table align="center" bgcolor="white" border="1" cellpadding="2">
-<tr>
-      <td><a href="/Mail/Status?%s">Status</a></td>
-      <td><a href="/Mail/Conf?%s">Configuration</a></td>
-      <td><a href="/Mail/Users?%s">Users</a></td>
-      <td><a href="/Mail/Msgs?%s">Messages</a></td>
-      <td><a href="/Mail/FWD?%s">Forwarding</a></td>
-      <td><a href="/Mail/Wel?%s">Welcome Msgs &amp; Prompts</a></td>
-      <td><a href="/Mail/HK?%s">Housekeeping</a></td>
-      <td><a href="/Mail/WP?%s">WP Update</a></td>
-      <td><a href="/">Node Menu</a></td>
-</tr></table>
-<br>
-<div style="text-align: center;"><font size="+1"><span style="font-family: monospace; font-weight: bold;">Main Configuration</span></font></div>
+	<body style="background-image: url(/background.jpg);" onload="initialize()" onresize="initialize()">
+		<h3 align="center">BPQ32 BBS %s</h3>
+		<table align="center" bgcolor="white" border="1" cellpadding="2">
+			<tr>
+				<td><a href="/Mail/Status?%s">Status</a></td>
+				<td><a href="/Mail/Conf?%s">Configuration</a></td>
+				<td><a href="/Mail/Users?%s">Users</a></td>
+				<td><a href="/Mail/Msgs?%s">Messages</a></td>
+				<td><a href="/Mail/FWD?%s">Forwarding</a></td>
+				<td><a href="/Mail/Wel?%s">Welcome Msgs &amp; Prompts</a></td>
+				<td><a href="/Mail/HK?%s">Housekeeping</a></td>
+				<td><a href="/Mail/WP?%s">WP Update</a></td>
+				<td><a href="/">Node Menu</a></td>
+			</tr>
+		</table>
+		<br />
+		<div style="text-align: center;"><font size="+1"><span style="font-family: monospace; font-weight: bold;">Main Configuration</span></font></div>
 
-<div id="main" style="border: 2px solid ; overflow: auto; position: relative; top: 10px; height: 900px; width: 700px; left: 86px;">
-<form border="1" style="font-family: monospace;" method="post" action="/Mail/Config?%s">
-  <h3>&nbsp;BBS Params</h3>
+		<div id="main" style="border: 2px solid ; overflow: auto; position: relative; top: 10px; height: 900px; width: 700px; left: 86px;">
+			<form border="1" style="font-family: monospace;" method="post" action="/Mail/Config?%s">
+				<h3>&nbsp;BBS Params</h3>
 &nbsp;BBS Call&nbsp;&nbsp;<input value="%s" name="BBSCall">&nbsp;SYSOP
 Call <input value="%s" name="SYSOPCall"><br>
 &nbsp;H Route&nbsp;&nbsp; <input value="%s" name="HRoute">
@@ -87,6 +89,6 @@ To&nbsp;&nbsp;&nbsp; Hold At<br>&nbsp;
 <textarea cols="8" rows="5" name="Hto">%s</textarea> 
 <textarea cols="8" rows="5" name="Hat">%s</textarea>
 
-<div style="position: absolute; left: 290px; top: 870px;"><input name="Save" value="Save" type="submit"> <input name="Cancel" value="Cancel" type="submit"></div>
-</form>
+		<div style="position: absolute; left: 290px; top: 870px;"><input name="Save" value="Save" type="submit"> <input name="Cancel" value="Cancel" type="submit"></div>
+	</form>
 </div>

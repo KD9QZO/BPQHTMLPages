@@ -1,68 +1,66 @@
 <!-- Version 4 10/10/2015 -->
 <form style="font-family: monospace;" method="post" action="/Mail/UserSave?%s">
-<h3 align=center>Update User %s</h3>
- <div style="position:absolute; left:10px;"> <table style="text-align: left; height: 156px;" cellpadding="2" cellspacing="0">
-    <tbody>
-      <tr>
-        <td style="vertical-align: middle; width: 20px;"><input %sname="BBS" type="checkbox"></td>
-        <td>BBS</td>
-        <td style="width: 20px;"><input %s name="PermitEmail" type="checkbox"></td>
-        <td style="width: 250px;">Permit Email</td>
-      </tr>
-      <tr>
-        <td style="vertical-align: middle; width: 20px;"><input %sname="PMS" type="checkbox"></td>
-        <td>PMS</td>
-        <td style="width: 20px;"><input %sname="RMSExUser" type="checkbox"></td>
-        <td>RMS Express User</td>
-      </tr>
-      <tr>
-        <td style="vertical-align: middle; width: 20px;"><input %sname="SYSOP" type="checkbox"></td>
-        <td>SYSOP</td>
-        <td style="width: 20px;"><input %s name="PollRMS" type="checkbox"></td>
-        <td>Poll RMS</td>
-      </tr>
-      <tr>
-        <td style="vertical-align: middle; width: 20px;"><input %sname="Expert" type="checkbox"></td>
-        <td>Expert</td>
-        <td colspan="2" rowspan="1">&nbsp;&nbsp;&nbsp;For SSID's&nbsp;
-<input style="width: 20px;" name="SSID1" value="%s">
-<input style="width: 20px;" name="SSID2" value="%s">
-<input style="width: 20px;" name="SSID3" value="%s">
-<input style="width: 20px;" name="SSID4" value="%s"></td>
-      </tr>
-      <tr>
-        <td style="vertical-align: top; width: 19px;"><input %sname="Excluded" type="checkbox"></td>
-        <td>Excluded</td>
-        <td style="width: 20px;"><input %sname="Hold" type="checkbox"></td>
-        <td>Hold Messages</td>
-      </tr>
-      <tr>
-        <td style="vertical-align: top; width: 19px;"><input %sname="SYSOPLM" type="checkbox"></td>
-        <td>Include SYSOP msgs in LM </td>
-        <td style="width: 20px;"><input %sname="NOWINLINK" type="checkbox"></td>
-        <td>Don't add @winlink.org</td>
-        </td>
-        <td><br>
-        </td>
-      </tr>
-     <tr>
-       <td style="width: 20px;"><input %sname="ALLOWBULLS" type="checkbox"></td>
-       <td>Allow Sending Bulls</td>
-        </td>
-		<td style="width: 20px;"><input %sname="NTSMPS" type="checkbox"></td>
-       <td>NTS MPS</td>
-        </td>
-        <td><br>
-        </td>
-      </tr>
-
-
-
-	  </tbody>
-  </table>
-  <br>
-  <br>
-  <table style="text-align: left;" border="0" cellpadding="2" cellspacing="0">
+	<h3 align=center>Update User %s</h3>
+	<div style="position:absolute; left:10px;"> <table style="text-align: left; height: 156px;" cellpadding="2" cellspacing="0">
+		<tbody>
+			<tr>
+				<td style="vertical-align: middle; width: 20px;"><input %sname="BBS" type="checkbox"></td>
+				<td>BBS</td>
+				<td style="width: 20px;"><input %s name="PermitEmail" type="checkbox"></td>
+				<td style="width: 250px;">Permit Email</td>
+			</tr>
+			<tr>
+				<td style="vertical-align: middle; width: 20px;"><input %sname="PMS" type="checkbox"></td>
+				<td>PMS</td>
+				<td style="width: 20px;"><input %sname="RMSExUser" type="checkbox"></td>
+				<td>RMS Express User</td>
+			</tr>
+			<tr>
+				<td style="vertical-align: middle; width: 20px;"><input %sname="SYSOP" type="checkbox"></td>
+				<td>SYSOP</td>
+				<td style="width: 20px;"><input %s name="PollRMS" type="checkbox"></td>
+				<td>Poll RMS</td>
+			</tr>
+			<tr>
+				<td style="vertical-align: middle; width: 20px;"><input %sname="Expert" type="checkbox"></td>
+				<td>Expert</td>
+				<td colspan="2" rowspan="1">&nbsp;&nbsp;&nbsp;For SSID's&nbsp;
+					<input style="width: 20px;" name="SSID1" value="%s">
+					<input style="width: 20px;" name="SSID2" value="%s">
+					<input style="width: 20px;" name="SSID3" value="%s">
+					<input style="width: 20px;" name="SSID4" value="%s">
+				</td>
+			</tr>
+			<tr>
+				<td style="vertical-align: top; width: 19px;"><input %sname="Excluded" type="checkbox"></td>
+				<td>Excluded</td>
+				<td style="width: 20px;"><input %sname="Hold" type="checkbox"></td>
+				<td>Hold Messages</td>
+			</tr>
+			<tr>
+				<td style="vertical-align: top; width: 19px;"><input %sname="SYSOPLM" type="checkbox"></td>
+				<td>Include SYSOP msgs in LM </td>
+				<td style="width: 20px;"><input %sname="NOWINLINK" type="checkbox"></td>
+				<td>Don't add @winlink.org</td>
+				</td>
+				<td>
+					<br />
+				</td>
+			</tr>
+			<tr>
+				<td style="width: 20px;"><input %sname="ALLOWBULLS" type="checkbox"></td>
+				<td>Allow Sending Bulls</td>
+				</td>
+				<td style="width: 20px;"><input %sname="NTSMPS" type="checkbox"></td>
+				<td>NTS MPS</td>
+				</td>
+				<td><br /></td>
+			</tr>
+		</tbody>
+	</table>
+	<br />
+	<br />
+	<table style="text-align: left;" border="0" cellpadding="2" cellspacing="0">
     <tbody>
       <tr>
         <td>Connects In<br>

@@ -194,8 +194,9 @@ Aliases<br />
   <textarea rows="8" cols="12" name="Aliases">%s</textarea><br><br>
 <input name=Submit value=Update type=submit> </form>
 </div>
-<div id="sidebar"> </div>
-</div>
-<div id="main"> </div>
-</div>
-</body></html>
+				<div id="sidebar"></div>
+			</div>
+			<div id="main"></div>
+		</div>
+	</body>
+</html>
